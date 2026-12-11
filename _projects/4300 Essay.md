@@ -3,7 +3,7 @@ layout: project
 title: Ethics Essay
 description:
 technologies: []
-image: /assets/images/robot.png
+image: /assets/images/plane.png
 ---
 <p> The 737 MAX crashed twice in five months: Lion Air Flight 610 in October 2018 (189 dead) and Ethiopian Airlines Flight 302 in March 2019 (157 dead). Both were tied to MCAS, a software that could aggressively nose down the plane in the case of a very high angle of attack. Pilots were not informed of it’s existence, a dangerous program that could override pilot input based on a single sensor. The design was motivated by heavy-handed cost cutting and allowed by the FAA’s blind delegation of certification to Boeing itself. In 2024, two Boeing whistleblowers ended up dead—one from infection, and one from suicide after years of hostile litigation. How does an engineer navigate ethics placed in this position?</p>
 <p>The central issue is what an engineer should do when learning of safety violations or corruption, especially in the face of employer pressure. Much of this class has focused on the wide scale ethics of those with decision making power. CEOs, marketing directors, ethics consultants, etc. Here I limit my scope to the individual engineer's decision-making, not to Boeing's corporate leadership or regulatory structure. I want to focus on the ethical decision-making of a normal, professional engineer, who has to confront the realities of maintain a job and the inevitable fight against an American corporation. For evidence, I consider the FAA’s report “Timeline of Activities Leading to the Certification of the Boeing 737 MAX 8 Aircraft and Actions Taken After the October 2018 Lion Air Accident” and the National Transportation Safety Board’s report ASR-19-01.</p>
