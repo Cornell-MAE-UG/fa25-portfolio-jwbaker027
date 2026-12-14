@@ -18,4 +18,4 @@ image: /assets/images/blade-front.png
 
 <img src="{{ '/assets/images/graph3.png' | relative_url }}" alt="Power curve for three different wind speeds" style="max-width: 100%;">
 
-<p>My contributions: I focused on the design process. I decided the relevant design parameters, derived the formula for pitch, and selected our design RPM. The bulk of my time was spent developing the Python script used to export a csv file containing our blade geometry based on the design and environmental parameters. See section 3 of the <a href="{{ '/assets/4272-report.pdf' | relative_url }}">full report</a> for a full summary of my work.</p>
+<p>My contributions: I focused on the design process. I decided the relevant design parameters, derived the formula for pitch, and selected our design RPM. The bulk of my time was spent developing the Python script used to export a csv file containing our blade geometry based on the design and environmental parameters. See section 3 of the <a href="{{ '/assets/4272 Design Report.pdf' | relative_url }}">report</a> for a full summary of my work.</p>
